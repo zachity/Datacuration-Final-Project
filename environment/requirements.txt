@@ -1,0 +1,18 @@
+#Core
+pandas
+numpy
+scipy
+
+#Plotting
+matplotlib
+seaborn
+
+#Modeling
+scikit-learn
+statsmodels
+
+#BRFSS XPT reading
+pyreadstat
+
+#Notebook 
+jupyter
